@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./templates/style.css">
+    <title>Ranking</title>
+</head>
+<body>
+    <header>
+        <h1>Ranking Jogadores</h1>
+    </header>
+    <main>
+        <section class="campoAdicionarInfo">
+            <h3>Adcionar jogador</h3>
+            <input id="nome" type="text" placeholder="Nome">
+            <button id="adcNome">Adicionar</button>
+            <input id="pontuacao" placeholder="Pontuação" type="number">
+            <button id="adcPontuacao">Adicionar</button>
+        </section>
+
+        <section class="secao-tabela">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Pontuação</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoTabela">
+    
+                </tbody>
+            </table>
+            <button onclick="atualizarTabela()">Gerar Ranking</button>
+        </section>
+    </main>
+    <footer></footer>
+
+</body>
+<script src="./scripts/script.js"></script>
+</html>
